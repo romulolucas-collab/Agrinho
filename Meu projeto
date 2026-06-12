@@ -1,8 +1,8 @@
+<!DOCTYPE html>
 o-novo-agro/
 │
 ├── index.html      (Onde fica o conteúdo e a estrutura do site)
 └── style.css       (Onde fica o visual e o design do site)
-<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -57,9 +57,6 @@ o-novo-agro/
         <p>&copy; 2026 O Novo Agro. Todos os direitos reservados.</p>
         <p>Contato: info@onovoagro.com.br</p>
     </footer>
-
-</body>
-</html>
 /* Configurações Gerais */
 * {
     margin: 0;
@@ -220,3 +217,5 @@ footer {
 footer p {
     margin-bottom: 10px;
 }
+</body>
+</html>
