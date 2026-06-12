@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Novo Agro | Tecnologia no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">O Novo Agro</div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#sustentabilidade">Sustentabilidade</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>O Futuro da Agricultura Já Chegou</h1>
+            <p>Conectando tecnologia, inovação e sustentabilidade para alimentar o mundo de forma inteligente.</p>
+            <a href="#tecnologias" class="btn">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="tecnologias" class="features">
+        <h2>Inovação no Campo</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Drones e Sensores</h3>
+                <p>Mapeamento térmico e monitoramento de pragas em tempo real para proteger a lavoura.</p>
+            </div>
+            <div class="card">
+                <h3>Inteligência Artificial</h3>
+                <p>Análise de dados para prever a colheita e otimizar o uso de água e fertilizantes.</p>
+            </div>
+            <div class="card">
+                <h3>Maquinário Autônomo</h3>
+                <p>Tratores e colheitadeiras pilotados por GPS que aumentam a precisão do plantio.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="sustentabilidade">
+        <h2>Compromisso Verde</h2>
+        <p>O Novo Agro não é apenas sobre produzir mais, mas produzir melhor. Focamos em técnicas que preservam o solo, reduzem a pegada de carbono e economizam recursos hídricos através do manejo de precisão.</p>
+    </section>
+
+    <footer id="contato">
+        <p>&copy; 2026 O Novo Agro. Todos os direitos reservados.</p>
+        <p>Contato: info@onovoagro.com.br</p>
+    </footer>
+
+</body>
+</html>
